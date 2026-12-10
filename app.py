@@ -146,4 +146,4 @@ and a two-week action plan. Distinguish observed facts from hypotheses.
 st.divider()
 _footer_spacer, _footer_credit = st.columns([3, 2])
 with _footer_credit:
-    st.caption("created by aneri shah | 2511192)")
+    st.caption("created by Aneri Shah | 2511192")
